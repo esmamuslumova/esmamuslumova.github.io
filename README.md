@@ -8,7 +8,7 @@ A static portfolio for SITE 1101 Project 4. It uses plain HTML, CSS, and JavaScr
 - `about.html` — About
 - `projects.html` — Projects
 
-The shared design system is split across `css/base.css`, `css/layout.css`, `css/components.css`, and `css/game.css`. Shared navigation and XP display behavior lives in `js/main.js`; `js/game.js` and `js/projects.js` are page-specific entry points for future work.
+The shared design system is split across `css/base.css`, `css/layout.css`, `css/components.css`, and `css/game.css`. Shared navigation, the GitHub link constant, and XP display behavior live in `js/main.js`. The About page's side-scrolling story game is handled by `js/game.js`; chapter progress and XP are saved in local storage, and the same chapters remain available as a plain list.
 
 ## Preview locally
 
