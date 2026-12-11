@@ -1,0 +1,10 @@
+.xp-counter,
+.placeholder-sticker {
+  font-family: var(--font-pixel);
+  text-transform: uppercase;
+}
+
+.xp-counter {
+  font-size: 0.48rem;
+  line-height: 1.8;
+}

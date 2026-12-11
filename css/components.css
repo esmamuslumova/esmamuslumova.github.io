@@ -1,0 +1,39 @@
+.button {
+  min-height: 3.3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 0.8rem 1.2rem;
+  border: var(--line);
+  box-shadow: 4px 4px 0 var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.button:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.button-dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.button-spark {
+  color: var(--yellow);
+  font-size: 1.2rem;
+}
+
+.button-dark > span:last-child {
+  font-size: 1.2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .icon-link {
+    transition: none;
+  }
+}
