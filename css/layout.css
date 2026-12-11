@@ -247,38 +247,13 @@
   transform: rotate(4deg);
 }
 
-.photo-placeholder {
+.profile-photo {
   height: 100%;
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 1rem;
+  width: 100%;
   border: 1px dashed var(--ink);
   background: var(--paper);
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 700;
-  line-height: 1.25;
-  text-align: center;
-}
-
-.photo-placeholder-mark {
-  width: 2.5rem;
-  height: 2.5rem;
-  display: grid;
-  place-items: center;
-  border: var(--line);
-  border-radius: 50%;
-  background: var(--mint);
-  font-size: 1.5rem;
-}
-
-.photo-caption {
-  position: absolute;
-  right: 0.75rem;
-  bottom: -1.9rem;
-  font-size: 0.68rem;
-  font-weight: 700;
+  object-fit: cover;
+  object-position: center;
 }
 
 .sticker {
@@ -339,9 +314,13 @@
   padding-block: clamp(3.5rem, 10vw, 8rem);
 }
 
+.page-intro {
+  margin-bottom: clamp(2.5rem, 7vw, 5.5rem);
+}
+
 .page-intro h1 {
   max-width: 18ch;
-  margin-bottom: clamp(2.5rem, 7vw, 5.5rem);
+  margin-bottom: 0;
   font-size: clamp(3.5rem, 12vw, 7.5rem);
   letter-spacing: -0.08em;
 }
@@ -351,110 +330,244 @@
   -webkit-text-stroke: 2px var(--ink);
 }
 
-.placeholder-panel {
-  position: relative;
-  min-height: 18rem;
-  display: grid;
-  align-content: center;
-  padding: clamp(1.5rem, 6vw, 4rem);
-  border: var(--line);
-  background: var(--mint);
-  box-shadow: 7px 7px 0 var(--ink);
+.about-lede {
+  max-width: 54rem;
+  margin: 1.5rem 0 0;
+  font-size: clamp(1.1rem, 2.7vw, 1.55rem);
+  line-height: 1.45;
 }
 
-.placeholder-panel p {
-  max-width: 35rem;
-  margin: 1rem 0 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.35rem, 4vw, 2.5rem);
-  font-weight: 600;
-  line-height: 1.2;
+.about-section {
+  margin-top: clamp(3.5rem, 8vw, 6.5rem);
 }
 
-.placeholder-index {
-  font-size: 0.7rem;
+.section-title-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.9rem;
+  border-bottom: var(--line);
+}
+
+.section-kicker,
+.card-kicker {
+  margin: 0;
+  font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.09em;
 }
 
-.placeholder-sticker {
-  position: absolute;
-  top: -1.5rem;
-  right: 1.5rem;
-  width: 5.75rem;
-  height: 5.75rem;
+.section-title-row h2 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.75rem);
+  letter-spacing: -0.07em;
+}
+
+.about-card-grid,
+.training-list {
   display: grid;
-  place-items: center;
+  gap: 1rem;
+}
+
+.about-card {
+  min-width: 0;
+  padding: clamp(1.35rem, 4vw, 2.25rem);
   border: var(--line);
-  border-radius: 50%;
-  background: var(--coral);
-  box-shadow: var(--sticker-shadow);
-  font-family: var(--font-pixel);
-  font-size: 0.5rem;
-  line-height: 1.8;
-  text-align: center;
-  transform: rotate(8deg);
 }
 
-.project-placeholders {
-  display: grid;
-  gap: 1.25rem;
+.about-card h3 {
+  margin: 0.75rem 0;
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  letter-spacing: -0.05em;
 }
 
-.project-placeholder {
-  position: relative;
-  min-height: 17rem;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  padding: clamp(1.5rem, 5vw, 3rem);
-  border: var(--line);
-  box-shadow: 5px 5px 0 var(--ink);
+.about-card p:last-child {
+  margin-bottom: 0;
 }
 
-.project-one {
-  background: var(--coral);
-}
-
-.project-two {
+.education-card-ada {
   background: var(--blue);
   color: var(--paper);
 }
 
-.project-three {
+.education-card-school {
   background: var(--yellow);
 }
 
-.project-number {
-  position: absolute;
-  top: 1rem;
-  right: 1.25rem;
-  font-family: var(--font-display);
-  font-size: 3.5rem;
-  font-weight: 700;
-  letter-spacing: -0.1em;
-  opacity: 0.55;
+.training-card-deneyap {
+  background: var(--mint);
 }
 
-.project-placeholder h2 {
-  margin: 0 0 0.7rem;
-  font-size: clamp(2rem, 7vw, 4rem);
+.training-card-electronics {
+  background: var(--lilac);
+}
+
+.training-card-math {
+  background: var(--coral);
+}
+
+.module-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.module-list li {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.health-passport {
+  margin-top: clamp(3.5rem, 8vw, 6.5rem);
+  padding: clamp(1.5rem, 6vw, 4rem);
+  border: var(--line);
+  background: var(--ink);
+  box-shadow: 7px 7px 0 var(--coral);
+  color: var(--paper);
+}
+
+.health-passport .section-kicker {
+  color: var(--yellow);
+}
+
+.health-passport h2 {
+  margin: 1rem 0;
+  color: var(--mint);
+  font-size: clamp(2.75rem, 9vw, 5.5rem);
+  letter-spacing: -0.08em;
+}
+
+.health-passport p {
+  max-width: 58rem;
+}
+
+.health-passport .health-passport-intro {
+  font-size: clamp(1.15rem, 3vw, 1.6rem);
+  line-height: 1.4;
+}
+
+.activity-card-awards {
+  background: var(--yellow);
+}
+
+.activity-card-mun {
+  background: var(--lilac);
+}
+
+.activity-card-volunteer {
+  background: var(--coral);
+}
+
+.plain-list {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.plain-list li::marker {
+  color: var(--blue);
+}
+
+.project-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.project-card {
+  min-width: 0;
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.35rem, 4vw, 2.5rem);
+  border: var(--line);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.project-card-logic {
+  background: var(--coral);
+}
+
+.project-card-hour {
+  background: var(--blue);
+  color: var(--paper);
+}
+
+.project-card-robotics {
+  background: var(--yellow);
+}
+
+.project-copy h2 {
+  margin: 0.65rem 0;
+  font-size: clamp(2.2rem, 7vw, 4rem);
   letter-spacing: -0.07em;
 }
 
-.project-placeholder p {
-  max-width: 26rem;
-  margin: 0;
+.project-copy p {
+  max-width: 34rem;
 }
 
-.project-kind {
-  position: absolute;
-  top: 1.25rem;
-  left: 1.25rem;
-  font-size: 0.65rem;
+.project-copy .project-note {
+  margin-bottom: 0;
+  font-size: 0.85rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+}
+
+.project-gallery {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-content: center;
+  gap: 0.65rem;
+}
+
+.project-gallery figure {
+  min-width: 0;
+  aspect-ratio: 1.4;
+  margin: 0;
+  overflow: hidden;
+  border: var(--line);
+  background: var(--paper);
+}
+
+.project-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-gallery-hour {
+  width: 100%;
+  max-width: 20.5rem;
+  grid-template-columns: repeat(2, minmax(0, 10rem));
+  justify-self: center;
+}
+
+.project-gallery-hour figure {
+  aspect-ratio: 4 / 3;
+}
+
+.project-gallery-hour img {
+  max-width: 10rem;
+}
+
+.project-card-hour .card-kicker {
+  color: var(--yellow);
+}
+
+.project-card-hour .project-copy p {
+  color: var(--paper);
+}
+
+.activity-grid .activity-card-volunteer {
+  grid-column: 1 / -1;
 }
 
 .site-footer {
@@ -553,26 +666,49 @@
   }
 
   .hero-copy {
-    max-width: 58%;
+    max-width: 52%;
   }
 
   .hero-art {
     right: 4%;
   }
 
-  .project-placeholders {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+  .section-title-row {
+    display: grid;
+    grid-template-columns: minmax(10rem, 0.45fr) 1fr;
+    align-items: end;
+    gap: 1rem;
   }
 
-  .project-placeholder {
-    min-height: 23rem;
+  .about-card-grid,
+  .training-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .training-card-deneyap {
+    grid-column: 1 / -1;
+  }
+
+  .project-card {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .project-gallery-hour {
+    justify-self: end;
   }
 
   .footer-top {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+  }
+}
+
+@media (min-width: 1080px) {
+  .hero-copy {
+    max-width: 58%;
   }
 }
 

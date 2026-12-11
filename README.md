@@ -20,7 +20,9 @@ Open `index.html` in a browser, then use the navigation to move between pages. N
 - Put project images in their matching folders under `assets/images/projects/`.
 - Put project notes in `docs/project-info/`.
 - Replace the example GitHub URL in each page's header and footer with the repository URL.
-- Replace the `[TODO: ...]` text as project information and photos are added.
+- Replace any `[TODO: ...]` text after confirming the corresponding project details.
+
+The Hour of Code photos are displayed as small gallery thumbnails. The source project-report `.docx` files are kept out of Git with `.gitignore`; do not publish them because they contain student names.
 
 The LinkedIn contact link is already set. Personal contact information such as a phone number, date of birth, and plain-text email is intentionally not included.
 
