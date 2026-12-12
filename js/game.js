@@ -4,6 +4,9 @@
     return;
   }
 
+  const mapToggle = game.querySelector("#story-map-toggle");
+  const mapMenu = game.querySelector("#story-map-menu");
+  const mapStops = game.querySelector("#story-map-stops");
   const chaptersList = game.querySelector("#story-chapters");
   const playArea = game.querySelector("#story-play-area");
   const listView = game.querySelector("#story-list-view");
@@ -34,7 +37,7 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   const requiredElements = [
-    chaptersList, playArea, listView, viewToggle, viewport, world, checkpoints,
+    mapToggle, mapMenu, mapStops, chaptersList, playArea, listView, viewToggle, viewport, world, checkpoints,
     character, checkpointCard, checkpointLabel, checkpointTitle, checkpointDetails,
     checkpointReward, checkpointContinue, checkpointClose, resetButton, xpProgress,
     xpLabel, levelLabel, characterLevel, characterXP, characterChapters, characterCurrent,
@@ -128,6 +131,37 @@
     checkpoints.replaceChildren(fragment);
   }
 
+  function closeMap(restoreFocus = false) {
+    mapMenu.hidden = true;
+    mapToggle.setAttribute("aria-expanded", "false");
+    if (restoreFocus) {
+      mapToggle.focus();
+    }
+  }
+
+  function buildMapStops() {
+    const fragment = document.createDocumentFragment();
+    chapters.forEach((chapter) => {
+      const item = document.createElement("li");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.chapter = String(chapter.index);
+      button.textContent = `${String(chapter.index + 1).padStart(2, "0")} · ${chapter.title}`;
+      button.addEventListener("click", () => {
+        stopWalking();
+        closeCheckpointCard();
+        state.position = chapter.x;
+        updateScene();
+        openCheckpoint(chapter.index);
+        saveProgress();
+        closeMap(true);
+      });
+      item.append(button);
+      fragment.append(item);
+    });
+    mapStops.replaceChildren(fragment);
+  }
+
   function updateCharacterSheet() {
     const level = Math.floor(state.xp / XP_PER_CHAPTER) + 1;
     const completed = state.unlocked.length;
@@ -188,8 +222,8 @@
       state.unlocked.push(index);
       state.xp += XP_PER_CHAPTER;
       saveProgress();
-      updateCharacterSheet();
     }
+    updateCharacterSheet();
 
     checkpointLabel.textContent = `CHAPTER ${String(index + 1).padStart(2, "0")} / 06`;
     checkpointTitle.textContent = chapter.title;
@@ -308,6 +342,12 @@
   }
 
   function handleMovementKey(event, isKeyDown) {
+    if (
+      event.target instanceof Element &&
+      event.target.closest("button, a, input, select, textarea")
+    ) {
+      return;
+    }
     const key = event.key.toLowerCase();
     const direction = key === "arrowright" || key === "d"
       ? 1
@@ -400,6 +440,7 @@
 
   loadProgress();
   buildCheckpointSigns();
+  buildMapStops();
   game.classList.add("is-enhanced");
   playArea.hidden = false;
   listView.hidden = true;
@@ -407,7 +448,14 @@
   updateCharacterSheet();
   updateScene();
 
-  game.addEventListener("keydown", (event) => handleMovementKey(event, true));
+  game.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !mapMenu.hidden) {
+      event.preventDefault();
+      closeMap(true);
+      return;
+    }
+    handleMovementKey(event, true);
+  });
   game.addEventListener("keyup", (event) => handleMovementKey(event, false));
   window.addEventListener("blur", stopWalking);
   viewport.addEventListener("pointerdown", handleScenePointerDown);
@@ -415,6 +463,14 @@
   viewport.addEventListener("pointerup", handleScenePointerUp);
   viewport.addEventListener("pointercancel", handleScenePointerUp);
   viewToggle.addEventListener("click", () => setListView(listView.hidden));
+  mapToggle.addEventListener("click", () => {
+    const open = mapMenu.hidden;
+    mapMenu.hidden = !open;
+    mapToggle.setAttribute("aria-expanded", String(open));
+    if (open) {
+      mapStops.querySelector("button")?.focus();
+    }
+  });
   checkpointContinue.addEventListener("click", closeCheckpointCard);
   checkpointClose.addEventListener("click", closeCheckpointCard);
   resetButton.addEventListener("click", () => {
