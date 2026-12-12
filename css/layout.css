@@ -33,9 +33,9 @@
 .wordmark {
   white-space: nowrap;
   font-family: var(--font-display);
-  font-size: clamp(1rem, 3.8vw, 1.35rem);
+  font-size: 1.65rem;
   font-weight: 700;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.06em;
   text-decoration: none;
 }
 
@@ -139,8 +139,10 @@
   padding: 0.45rem 0.65rem;
   border: var(--line);
   background: var(--mint);
+  font-family: var(--font-pixel);
   font-size: 0.7rem;
   font-weight: 700;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -156,22 +158,24 @@
 
 .home-page {
   display: flex;
+  flex-direction: column;
   align-items: stretch;
 }
 
 .home-hero {
   position: relative;
   width: 100%;
-  min-height: 42rem;
   display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   align-items: center;
-  padding-block: 4rem 5.5rem;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  padding-block: clamp(3rem, 7vw, 6rem) 2rem;
 }
 
 .hero-copy {
   position: relative;
   z-index: 2;
-  max-width: 44rem;
+  max-width: 42rem;
 }
 
 .eyebrow {
@@ -194,7 +198,7 @@
 
 .home-hero h1 {
   margin-bottom: 1.1rem;
-  font-size: clamp(4.5rem, 18vw, 9.5rem);
+  font-size: clamp(4rem, 11vw, 8rem);
   letter-spacing: -0.095em;
 }
 
@@ -223,19 +227,11 @@
   line-height: 1.45;
 }
 
-.hero-note {
-  margin: 0.95rem 0 0;
-  font-size: 0.85rem;
-}
-
 .hero-art {
-  position: absolute;
-  top: 50%;
-  right: clamp(0rem, 3vw, 3rem);
-  width: min(36vw, 25rem);
-  min-width: 16rem;
+  position: relative;
+  width: min(100%, 27rem);
   aspect-ratio: 0.78;
-  transform: translateY(-48%);
+  justify-self: center;
 }
 
 .photo-frame {
@@ -298,12 +294,12 @@
 }
 
 .hero-bottom-line {
-  position: absolute;
-  right: 0;
-  bottom: 1.5rem;
-  left: 0;
+  grid-column: 1 / -1;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-top: 0.5rem;
   padding-top: 0.75rem;
   border-top: var(--line);
   font-size: 0.65rem;
@@ -489,28 +485,6 @@
   gap: 1.5rem;
 }
 
-.home-missions {
-  display: grid;
-  gap: 2rem;
-  padding-block: clamp(3.5rem, 9vw, 7rem);
-  border-top: var(--line);
-}
-
-.home-missions-intro h2 {
-  margin: 0 0 1rem;
-  font-size: clamp(2.75rem, 8vw, 5rem);
-  letter-spacing: -0.08em;
-}
-
-.home-missions-intro > p:not(.eyebrow) {
-  max-width: 28rem;
-}
-
-.home-mission-grid {
-  display: grid;
-  gap: 1rem;
-}
-
 .activity-grid .activity-card-volunteer {
   grid-column: 1 / -1;
 }
@@ -606,16 +580,12 @@
     margin-left: 0.35rem;
   }
 
-  .home-hero {
-    min-height: min(48rem, calc(100vh - 11rem));
-  }
-
   .hero-copy {
-    max-width: 52%;
+    max-width: 100%;
   }
 
   .hero-art {
-    right: 4%;
+    width: min(100%, 27rem);
   }
 
   .section-title-row {
@@ -634,26 +604,6 @@
     grid-column: 1 / -1;
   }
 
-  .project-card {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    align-items: center;
-    gap: 2rem;
-  }
-
-  .project-gallery-hour {
-    justify-self: end;
-  }
-
-  .home-missions {
-    grid-template-columns: minmax(15rem, 0.8fr) minmax(0, 1.2fr);
-    align-items: start;
-    gap: clamp(2rem, 5vw, 5rem);
-  }
-
-  .home-mission-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .footer-top {
     flex-direction: row;
     align-items: center;
@@ -661,18 +611,11 @@
   }
 }
 
-@media (min-width: 1080px) {
-  .hero-copy {
-    max-width: 58%;
-  }
-}
-
 @media (max-width: 759px) {
   .home-hero {
-    min-height: auto;
-    grid-template-rows: auto auto;
-    gap: 2rem;
-    padding-block: 3rem 5rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
+    padding-block: 2.5rem 1.5rem;
   }
 
   .hero-copy {
@@ -680,21 +623,16 @@
   }
 
   .home-hero h1 {
-    font-size: clamp(4.25rem, 22vw, 7rem);
+    font-size: clamp(4rem, 19vw, 6rem);
   }
 
   .hero-art {
-    position: relative;
-    top: auto;
-    right: auto;
-    width: min(70%, 20rem);
-    min-width: 0;
+    width: min(84%, 20rem);
     justify-self: center;
-    transform: none;
   }
 
   .hero-bottom-line {
-    bottom: 1rem;
+    margin-top: 0.25rem;
     font-size: 0.55rem;
   }
 

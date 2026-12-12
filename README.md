@@ -7,8 +7,9 @@ A static portfolio for SITE 1101 Project 4. It uses plain HTML, CSS, and JavaScr
 - `index.html` — Home
 - `about.html` — About
 - `projects.html` — Projects
+- `play.html` — Play my story
 
-The shared design system is split across `css/base.css`, `css/layout.css`, `css/components.css`, and `css/game.css`. Shared navigation, the GitHub link constant, and XP display behavior live in `js/main.js`. The About page's side-scrolling story game is handled by `js/game.js`; chapter progress and XP are saved in local storage, and the same chapters remain available as a plain list.
+The shared design system is split across `css/base.css`, `css/layout.css`, and `css/components.css`. The side-scrolling story game has its own styles in `css/game.css` and behavior in `js/game.js`; the project photo lightbox is in `js/projects.js`. Shared navigation and XP display behavior lives in `js/main.js`.
 
 ## Preview locally
 
@@ -19,8 +20,7 @@ Open `index.html` in a browser, then use the navigation to move between pages. N
 - Put your profile image in `assets/images/profile/`.
 - Put project images in their matching folders under `assets/images/projects/`.
 - Put project notes in `docs/project-info/`.
-- Replace the example GitHub URL in each page's header and footer with the repository URL.
-- Replace any `[TODO: ...]` text after confirming the corresponding project details.
+- The GitHub icon links to Asma's GitHub profile.
 
 The Hour of Code photos are displayed as small gallery thumbnails. The source project-report `.docx` files are kept out of Git with `.gitignore`; do not publish them because they contain student names.
 

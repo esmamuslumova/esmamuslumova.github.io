@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Projects by Asma Muslumova.">
+    <meta name="description" content="Four projects by Asma Muslumova: Logic Gates, Hour of Code, Robotics, and Health Passport.">
+    <meta name="author" content="Asma Muslumova">
     <meta name="theme-color" content="#FAF6EE">
-    <title>Projects — Asma Muslumova</title>
+    <title>Projects | Asma Muslumova</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/game.css">
     <script src="js/main.js" defer></script>
     <script src="js/projects.js" defer></script>
   </head>
@@ -20,7 +20,7 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="wordmark" href="index.html" aria-label="Asma Muslumova home">Asma Muslumova<span>.</span></a>
+        <a class="wordmark" href="index.html" aria-label="Asma Muslumova home">M.A<span>.</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
           <span class="menu-toggle-label">Menu</span>
           <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span></span>
@@ -29,8 +29,8 @@
           <a class="nav-link" href="index.html">Home</a>
           <a class="nav-link" href="about.html">About</a>
           <a class="nav-link" href="projects.html" aria-current="page">Projects</a>
-          <!-- TODO: replace with my repo URL -->
-          <a class="icon-link nav-github github-link" data-github-link href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <a class="nav-link" href="play.html">Play</a>
+          <a class="icon-link nav-github" href="https://github.com/esmamuslumova" target="_blank" rel="noopener noreferrer" aria-label="My GitHub profile">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.2 3.26.92.1-.72.39-1.2.7-1.48-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.02.76 2.07V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg>
           </a>
           <span class="xp-counter" aria-label="Level 1, 0 experience points"><span class="xp-level">LV 01</span><span class="xp-divider" aria-hidden="true">/</span><span>XP <span id="xp-count">00</span></span></span>
@@ -40,180 +40,95 @@
 
     <main id="main-content" class="page-shell interior-page projects-page">
       <section class="page-intro" aria-labelledby="page-title">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> SITE 1101 · TEAM 55</p>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> SITE 1101 · TEAM 55 + PERSONAL</p>
         <h1 id="page-title">Project<br><span class="text-outline">missions.</span></h1>
-        <p class="projects-lede">Three team projects from my first year at ADA University, plus a personal project I started earlier.</p>
+        <p class="projects-lede"><strong>4 projects:</strong> three Team 55 class projects and my personal Health Passport app.</p>
       </section>
-      <section class="project-list" aria-label="Project missions">
+
+      <section class="project-list" aria-label="Four projects">
         <article class="project-card project-card-logic" id="logic-gates" aria-labelledby="logic-gates-title">
           <header class="mission-header">
             <div class="mission-heading">
               <p class="card-kicker">MISSION 01 · TEAM 55</p>
               <h2 id="logic-gates-title">Logic Gates</h2>
-              <p class="project-summary">I built and demonstrated the OR gate for our breadboard logic-gates project.</p>
             </div>
             <span class="mission-badge">MISSION COMPLETE</span>
           </header>
-          <div class="project-details">
-            <section class="project-detail" aria-labelledby="logic-gates-task">
-              <h3 id="logic-gates-task">The task</h3>
-              <p>In three one-hour visits to the ADA Makerspace, our team built and tested basic logic gates from scratch. We used PN2222 NPN transistors, 330-ohm and 2-kilohm resistors, pushbuttons, LEDs, and jumper wires. We also made a video explaining how each gate is built and why it works.</p>
-              <p>[TODO: I will explain how my OR gate works in 2–3 sentences.]</p>
-            </section>
-            <section class="project-detail project-roles" aria-label="My role and team">
-              <p><strong>My role:</strong> I built and demonstrated the OR gate, recorded its voice-over, attended every lab session, and helped film and edit the creative parts of the video.</p>
-              <p><strong>Team:</strong> Burlakhatun Nasirli built the NOT gate, and Ughur Mammadhasanli built the AND gate. Satiar Seifi built the bonus XOR gate with Team 14. Both teams practiced it in Tinkercad before building it in the lab.</p>
-            </section>
-          </div>
-          <section class="project-media" aria-labelledby="logic-gates-photos">
-            <div class="media-heading">
-              <h3 id="logic-gates-photos">Photos</h3>
-              <p>[TODO: Confirm what each photo shows.]</p>
-            </div>
-            <div class="project-gallery" role="group" aria-label="Logic Gates project photos">
+          <ul class="project-tags" aria-label="Topics">
+            <li>Hardware</li><li>Electronics</li><li>Teamwork</li>
+          </ul>
+          <p class="project-summary">Team 55 built and tested basic logic gates from scratch on breadboards at the ADA Makerspace, using PN2222 NPN transistors, 330-ohm and 2k-ohm resistors, pushbuttons, an LED, and jumper wires. Across three one-hour lab visits, both teams first practiced in Tinkercad, then rebuilt the gates physically. Each teammate built one gate: Burlakhatun made the NOT gate, Ughur the AND gate, I made the OR gate, and Satiar built the bonus XOR with Team 14. We made videos explaining how each gate works. I built and demonstrated the OR gate, recorded its voice-over, and helped film and edit the creative parts of the video.</p>
+          <section class="project-media" aria-label="Logic Gates project photos">
+            <div class="project-gallery" role="group" aria-label="Logic Gates project photo gallery">
               <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-1-logic-gates/logic-gates-or-gate-01.jpg" alt="Team 55 members sit together at a table during the Logic Gates project." width="1280" height="715" loading="lazy"></button></figure>
               <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-1-logic-gates/logic-gates-or-gate-02.jpg" alt="Hands adjust a breadboard circuit with jumper wires during the Logic Gates project." width="1280" height="715" loading="lazy"></button></figure>
             </div>
           </section>
-          <section class="project-video-section" aria-labelledby="logic-gates-videos">
-            <h3 id="logic-gates-videos">Project videos</h3>
-            <div class="video-grid">
-              <div class="video-card">
-                <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/vOdbpaUXt1M" title="Team 55 Logic Gates project video 1" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-                <p class="video-fallback"><a href="https://youtu.be/vOdbpaUXt1M" target="_blank" rel="noreferrer">Watch Logic Gates video 1 on YouTube</a></p>
-              </div>
-              <div class="video-card">
-                <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/8X5B-k8XEHE" title="Team 55 Logic Gates project video 2" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-                <p class="video-fallback"><a href="https://youtu.be/8X5B-k8XEHE" target="_blank" rel="noreferrer">Watch Logic Gates video 2 on YouTube</a></p>
-              </div>
-            </div>
-          </section>
-          <ul class="project-tags" aria-label="Topics">
-            <li>Hardware</li><li>Electronics</li><li>Teamwork</li>
-          </ul>
+          <div class="project-actions">
+            <a class="button button-dark" href="https://youtu.be/vOdbpaUXt1M" target="_blank" rel="noopener noreferrer" aria-label="Watch Logic Gates video 1">Watch the video <span aria-hidden="true">↗</span></a>
+            <a class="button button-dark" href="https://youtu.be/8X5B-k8XEHE" target="_blank" rel="noopener noreferrer" aria-label="Watch Logic Gates video 2">Watch the video <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
+
         <article class="project-card project-card-hour" id="hour-of-code" aria-labelledby="hour-of-code-title">
           <header class="mission-header">
             <div class="mission-heading">
               <p class="card-kicker">MISSION 02 · TEAM 55</p>
               <h2 id="hour-of-code-title">Hour of Code</h2>
-              <p class="project-summary">I spoke at the opening, then helped teach a MakeCode session at a Baku school.</p>
             </div>
             <span class="mission-badge">MISSION COMPLETE</span>
           </header>
-          <div class="project-details">
-            <section class="project-detail" aria-labelledby="hour-of-code-task">
-              <h3 id="hour-of-code-task">The task</h3>
-              <p>We ran an Hour of Code session for 15 students at General Məhəmməd Əsədov adına 29 nömrəli tam orta məktəb in Baku, teaching with Microsoft MakeCode. We prepared the presentation in Azerbaijani, printed certificates with each student’s name, and brought small gifts. Every Team 55 member taught the students.</p>
-            </section>
-            <section class="project-detail project-roles" aria-label="My role and team">
-              <p><strong>My role:</strong> I was the main speaker in the opening presentation and one of the two people who edited the final video.</p>
-              <p><strong>Team:</strong> Satiar Seifi prepared the Azerbaijani presentation and certificates. Ughur Mammadhasanli prepared the gifts and also taught. Burlakhatun Nasirli coordinated with the school and also edited the video.</p>
-            </section>
-            <section class="project-detail project-reflection" aria-labelledby="hour-of-code-reflection">
-              <h3 id="hour-of-code-reflection">What went wrong / what I learned</h3>
-              <p>The school computers and internet did not work, so we shared internet from our phones for the session.</p>
-              <p>[TODO: Add 1–2 sentences in my own words about teaching the students.]</p>
-            </section>
-          </div>
-          <section class="project-media" aria-labelledby="hour-of-code-photos">
-            <div class="media-heading">
-              <h3 id="hour-of-code-photos">Photos</h3>
-              <p>Student photos are shown at thumbnail size.</p>
-            </div>
-            <div class="project-gallery project-gallery-hour" role="group" aria-label="Hour of Code project photos">
+          <ul class="project-tags" aria-label="Topics">
+            <li>Teaching</li><li>Community</li><li>MakeCode</li>
+          </ul>
+          <p class="project-summary">Team 55 ran an Hour of Code session for 15 students at General Məhəmməd Əsədov adına 29 nömrəli tam orta məktəb in Baku, using Microsoft MakeCode, and every team member taught during the session. We prepared a presentation in Azerbaijani, printed certificates with every student’s name, and brought small gifts. The school computers and internet did not work, so we used our phones to give the students internet access. Satiar prepared the presentation and certificates, Ughur prepared the gifts, and Burlakhatun coordinated with the school. I was the main speaker in the opening presentation and one of the two people who edited the final video.</p>
+          <section class="project-media" aria-label="Hour of Code project photos">
+            <div class="project-gallery project-gallery-hour" role="group" aria-label="Hour of Code project photo gallery">
               <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog" data-thumbnail-only><img src="assets/images/projects/project-2-hour-of-code/hour-of-code-01.jpg" alt="School students work at laptops during an Hour of Code lesson as a presenter stands by the screen." width="1280" height="830" loading="lazy"></button></figure>
               <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog" data-thumbnail-only><img src="assets/images/projects/project-2-hour-of-code/hour-of-code-02.jpg" alt="School students stand together holding completion certificates." width="1599" height="1202" loading="lazy"></button></figure>
             </div>
           </section>
-          <section class="project-video-section" aria-labelledby="hour-of-code-video">
-            <h3 id="hour-of-code-video">Project video</h3>
-            <div class="video-card">
-              <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/oT9SDhfhUbk" title="Team 55 Hour of Code session video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <p class="video-fallback"><a href="https://www.youtube.com/watch?v=oT9SDhfhUbk" target="_blank" rel="noreferrer">Watch the Hour of Code video on YouTube</a></p>
-            </div>
-          </section>
-          <ul class="project-tags" aria-label="Topics">
-            <li>Teaching</li><li>Community</li><li>MakeCode</li>
-          </ul>
+          <div class="project-actions">
+            <a class="button button-dark" href="https://www.youtube.com/watch?v=oT9SDhfhUbk" target="_blank" rel="noopener noreferrer">Watch the video <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
+
         <article class="project-card project-card-robotics" id="robotics" aria-labelledby="robotics-title">
           <header class="mission-header">
             <div class="mission-heading">
               <p class="card-kicker">MISSION 03 · TEAM 55</p>
               <h2 id="robotics-title">Robotics</h2>
-              <p class="project-summary">I led the robot build for our LEGO EV3 line-follower project.</p>
             </div>
             <span class="mission-badge">MISSION COMPLETE</span>
           </header>
-          <div class="project-details">
-            <section class="project-detail" aria-labelledby="robotics-task">
-              <h3 id="robotics-task">The task</h3>
-              <p>We built and programmed a LEGO Mindstorms EV3 robot to detect and follow a predefined black line. We used MakeCode (JavaScript), a color sensor, and a gyro sensor. Our team completed both tracks, including the complex one.</p>
-            </section>
-            <section class="project-detail project-roles" aria-label="My role and team">
-              <p><strong>My role:</strong> I led the robot construction and checked that the sensors worked and were calibrated, including keeping the color sensor 5–10 mm above the ground and stabilizing the gyro.</p>
-              <p><strong>Team:</strong> Satiar Seifi was the main programmer and tested the code in a simulation he built. Ughur Mammadhasanli led photos, video, and track testing. Burlakhatun Nasirli led video editing.</p>
-            </section>
-            <section class="project-detail project-reflection" aria-labelledby="robotics-challenge">
-              <h3 id="robotics-challenge">What went wrong</h3>
-              <p>One lab session was canceled because of technical difficulties, so we had only two lab sessions.</p>
-            </section>
-          </div>
-          <section class="project-media" aria-labelledby="robotics-photos">
-            <div class="media-heading">
-              <h3 id="robotics-photos">Photos</h3>
-            </div>
-            <div class="project-gallery" role="group" aria-label="Robotics project photos">
-              <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-3-robotics/robotics-01.jpg" alt="Team members work together around the robot and a laptop in a lab." width="1280" height="722" loading="lazy"></button></figure>
-              <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-3-robotics/robotics-02.jpg" alt="A simulator graphic shows the robot's routes on two complex line tracks and one rectangular track." width="1280" height="708" loading="lazy"></button></figure>
-              <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-3-robotics/robotics-03.jpg" alt="A LEGO EV3 robot sits on the black tape route it follows." width="1280" height="719" loading="lazy"></button></figure>
-            </div>
-          </section>
-          <section class="project-video-section" aria-labelledby="robotics-video">
-            <h3 id="robotics-video">Project video</h3>
-            <div class="video-card">
-              <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/hSQahQ8GUxs" title="Team 55 LEGO EV3 Robotics project video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <p class="video-fallback"><a href="https://www.youtube.com/watch?v=hSQahQ8GUxs" target="_blank" rel="noreferrer">Watch the Robotics video on YouTube</a></p>
-            </div>
-          </section>
-          <section class="project-code" aria-labelledby="robotics-code">
-            <h3 id="robotics-code">Code</h3>
-            <p class="code-summary">The program calibrates black against the floor, follows the line edge with PD steering using KP and KD, uses the gyro to track direction, searches for the line if it gets lost, and handles the wide black box.</p>
-            <details class="code-details">
-              <summary>Code by Satiar Seifi</summary>
-              <p>[TODO: Add <code>assets/code/line-follower.ts</code>; the file is currently missing.]</p>
-            </details>
-          </section>
           <ul class="project-tags" aria-label="Topics">
             <li>Robotics</li><li>Coding</li><li>Sensors</li>
           </ul>
+          <p class="project-summary">Team 55 built and programmed a LEGO Mindstorms EV3 robot to follow a predefined black line, using MakeCode (JavaScript), a color sensor, and a gyro sensor. We had only two lab sessions because one was cancelled for technical reasons, but completed both tracks, including the complex one. Satiar was the main programmer, Ughur handled photos, video, and track testing, and Burlakhatun edited the video. I led construction and checked the sensor setup, keeping the color sensor 5–10 mm above the ground and stabilizing the gyro.</p>
+          <section class="project-media" aria-label="Robotics project photos">
+            <div class="project-gallery" role="group" aria-label="Robotics project photo gallery">
+              <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-3-robotics/robotics-01.jpg" alt="Team 55 members work together around the robot and a laptop in a lab." width="1280" height="722" loading="lazy"></button></figure>
+              <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-3-robotics/robotics-02.jpg" alt="One of the line tracks our LEGO EV3 robot follows." width="1280" height="708" loading="lazy"></button></figure>
+              <figure><button class="gallery-trigger" type="button" aria-haspopup="dialog"><img src="assets/images/projects/project-3-robotics/robotics-03.jpg" alt="Another line track our LEGO EV3 robot follows." width="1280" height="719" loading="lazy"></button></figure>
+            </div>
+          </section>
+          <div class="project-actions">
+            <a class="button button-dark" href="https://www.youtube.com/watch?v=hSQahQ8GUxs" target="_blank" rel="noopener noreferrer">Watch the video <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
+
         <article class="project-card project-card-health" id="health-passport" aria-labelledby="health-passport-title">
           <header class="mission-header">
             <div class="mission-heading">
               <p class="card-kicker">PERSONAL PROJECT</p>
               <h2 id="health-passport-title">Health Passport</h2>
-              <p class="project-summary">A long-running startup project I conceived and built.</p>
             </div>
-            <span class="mission-badge mission-badge-personal">PERSONAL PROJECT</span>
+            <span class="mission-badge mission-badge-personal">MISSION COMPLETE</span>
           </header>
-          <div class="project-details">
-            <section class="project-detail" aria-labelledby="health-passport-task">
-              <h3 id="health-passport-task">The task</h3>
-              <p>Health Passport is a mobile app that gives patients a QR/RFID-readable digital medical identity, with an SOS button, encrypted records, and an AI health assistant.</p>
-            </section>
-            <section class="project-detail project-roles" aria-label="My role">
-              <p><strong>My role:</strong> I conceived and built the app.</p>
-            </section>
-          </div>
-          <section class="project-media" aria-labelledby="health-passport-photos">
-            <div class="media-heading"><h3 id="health-passport-photos">Screenshots</h3></div>
-            <div class="project-gallery-placeholder">[TODO: Add Health Passport screenshots.]</div>
-          </section>
-          <ul class="project-tags" aria-label="Project type">
-            <li>Personal project</li><li>Health Passport</li>
+          <ul class="project-tags" aria-label="Topics">
+            <li>Personal project</li><li>Mobile app</li><li>Healthcare</li><li>AI</li>
           </ul>
+          <p class="project-summary">I came up with and built Health Passport to reduce medical mistakes caused by scattered or hard-to-reach patient records. It gives a patient one digital medical identity, readable by QR code or RFID, with medical history, allergies, current prescriptions, blood type, and emergency contacts so an authorized healthcare provider can see the record instantly. The app includes an encrypted records vault, a one-tap SOS button that sends live GPS, an AI health assistant using Google Gemini, appointment management, nutrition and fitness tracking, and a community health module. I started the idea during DENEYAP in November 2022. I have presented it at university-level hackathons and innovation competitions, where it placed among the top university teams.</p>
         </article>
       </section>
     </main>
@@ -230,12 +145,11 @@
       <div class="footer-top">
         <p class="footer-signoff">Thanks for stopping by<span>!</span></p>
         <nav class="footer-navigation" aria-label="Footer navigation">
-          <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a>
-          <!-- TODO: replace with my repo URL -->
-          <a class="icon-link footer-github github-link" data-github-link href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="play.html">Play</a>
+          <a class="icon-link footer-github" href="https://github.com/esmamuslumova" target="_blank" rel="noopener noreferrer" aria-label="My GitHub profile">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.2 3.26.92.1-.72.39-1.2.7-1.48-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.02.76 2.07V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg>
           </a>
-          <a class="linkedin-link" href="https://www.linkedin.com/in/asma-m-24b918382/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="linkedin-link" href="https://www.linkedin.com/in/asma-m-24b918382/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
       <div class="footer-bottom"><span>© <span class="current-year">2026</span> Asma Muslumova</span><span>MADE FOR SITE 1101</span></div>
