@@ -1,3 +1,4 @@
+// Keyboard-accessible project photo lightbox.
 (() => {
   const lightbox = document.querySelector("#project-lightbox");
   const lightboxImage = lightbox?.querySelector(".lightbox-image");

@@ -1,3 +1,4 @@
+// Build the accessible fast-travel map and progress display.
 (() => {
   function createMap(list, progress, count, stops, visited, onTravel) {
     const positions = stops.map((stop, index) => {

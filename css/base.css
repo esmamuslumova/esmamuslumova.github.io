@@ -1,8 +1,10 @@
+/* Shared design tokens, reset, and base typography. */
 :root {
   color-scheme: light;
   --paper: #faf6ee;
   --ink: #1b1f3b;
   --coral: #ff6b57;
+  --coral-ink: #b83e35;
   --blue: #3d5afe;
   --yellow: #ffd23f;
   --mint: #4adea4;

@@ -7,6 +7,7 @@
     <meta name="author" content="Asma Muslumova">
     <meta name="theme-color" content="#FAF6EE">
     <title>About | Asma Muslumova</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -43,6 +44,25 @@
         <h1 id="page-title">About <span class="text-outline">me.</span></h1>
         <p class="about-lede">I was born and am based in Baku. I graduated from Baku European Lyceum in 2026, and started my BSc in Electrical &amp; Electronics Engineering at ADA University that September.</p>
       </header>
+
+      <section class="about-section about-quest-map" aria-labelledby="quest-map-title">
+        <div class="section-title-row">
+          <p class="section-kicker">THE QUEST MAP</p>
+          <h2 id="quest-map-title">Pick a stop</h2>
+        </div>
+        <nav class="quest-map-grid" aria-label="About and project sections">
+          <a class="quest-map-stop" href="#quest-map-title"><span>01</span>Start</a>
+          <a class="quest-map-stop" href="#page-title"><span>02</span>About me</a>
+          <a class="quest-map-stop" href="#education-title"><span>03</span>Education</a>
+          <a class="quest-map-stop" href="#health-passport-title"><span>04</span>Health Passport</a>
+          <a class="quest-map-stop" href="projects.html#logic-gates"><span>05</span>Logic Gates</a>
+          <a class="quest-map-stop" href="projects.html#hour-of-code"><span>06</span>Hour of Code</a>
+          <a class="quest-map-stop" href="projects.html#robotics"><span>07</span>Robotics</a>
+          <a class="quest-map-stop" href="#awards"><span>08</span>Awards</a>
+          <a class="quest-map-stop" href="#community"><span>09</span>Community</a>
+        </nav>
+        <p class="quest-map-play"><a class="button button-outline" href="play.html">Play the interactive map <span aria-hidden="true">↗</span></a></p>
+      </section>
 
       <section class="about-section about-story" aria-labelledby="about-story-title">
         <div class="section-title-row">
@@ -125,7 +145,7 @@
           <h2 id="activities-title">Awards &amp; activities</h2>
         </div>
         <div class="about-card-grid activity-grid">
-          <article class="about-card activity-card activity-card-awards">
+          <article class="about-card activity-card activity-card-awards" id="awards">
             <p class="card-kicker">AWARDS</p>
             <ul class="plain-list">
               <li>First place at the Teens in AI IWD2025 Global Techathon with team Synaps.</li>
@@ -136,7 +156,7 @@
             <p class="card-kicker">MODEL UNITED NATIONS</p>
             <p>I was Director of ECOSOC at BELMUN 2025.</p>
           </article>
-          <article class="about-card activity-card activity-card-volunteer">
+          <article class="about-card activity-card activity-card-volunteer" id="community">
             <p class="card-kicker">VOLUNTEERING</p>
             <ul class="plain-list">
               <li>F1 Azerbaijan Grand Prix: Events Team (September 2025) and SPS Team (September 2026).</li>

@@ -1,3 +1,4 @@
+/* Shared page layout, navigation, and footer. */
 .skip-link {
   position: fixed;
   z-index: 20;
@@ -40,7 +41,7 @@
 }
 
 .wordmark span {
-  color: var(--coral);
+  color: var(--coral-ink);
 }
 
 .menu-toggle {
@@ -517,7 +518,7 @@
 }
 
 .footer-signoff span {
-  color: var(--coral);
+  color: var(--coral-ink);
 }
 
 .footer-navigation {

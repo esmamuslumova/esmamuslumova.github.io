@@ -1,3 +1,4 @@
+// Draw the resume world and define its nine information stops.
 (() => {
   const ink = "#1b1f3b";
   const paper = "#faf6ee";
@@ -12,7 +13,7 @@
   const stops = [
     { title: "Start", short: "Start", kind: "sign", x: 180, accent: "yellow", details: ["Welcome! Use the arrow keys or A/D to walk, W, Space, or Up to jump, and E or Enter near a stop to read it. The Map lets you jump anywhere."] },
     { title: "About me", short: "About me", kind: "city", x: 730, accent: "coral", details: ["I’m Asma Muslumova, from Baku, and a first-year Electrical & Electronics Engineering student at ADA University. I graduated from Baku European Lyceum in 2026.", "Languages: Azerbaijani (native), Turkish (C2), English (C1–C2), and Russian (B1)."] },
-    { title: "Education", short: "Education", kind: "school", x: 1290, accent: "blue", details: ["Baku European Lyceum (2018–2026); ADA University (since September 2026).", "DENEYAP and “Gələcəyin Teknologiya Ulduzları” programme (2022–2024), with distinction and a full scholarship; School Electronics certificate (2022–2023); ABB Summer Math Camp (2024)."] },
+    { title: "Education", short: "Education", kind: "school", x: 1290, accent: "blue", details: ["Baku European Lyceum (2018–2026); ADA University (since September 2026).", "DENEYAP and “Gələcəyin Texnologiya Ulduzları” programme (November 2022–July 2025), with distinction and a full scholarship; School Electronics certificate (2022–2023); ABB Summer Math Camp (2024)."] },
     { title: "Skills and startup", short: "Skills + startup", kind: "lab", x: 1840, accent: "mint", details: ["Skills: Python, C, C++, JavaScript, HTML/CSS, Arduino, Multisim, circuit prototyping, teamwork, and presenting.", "Health Passport is my mobile health app idea: a QR/RFID digital medical identity with an SOS button."], actions: [{ label: "See Health Passport", href: "projects.html#health-passport" }] },
     { title: "Project 1 · Logic Gates", short: "Logic Gates", kind: "circuit", x: 2390, accent: "coral", details: ["Team 55 built and tested basic logic gates from scratch at the ADA Makerspace. I built and demonstrated the OR gate, recorded its voice-over, and helped film and edit our video."], actions: [{ label: "See Logic Gates", href: "projects.html#logic-gates" }] },
     { title: "Project 2 · Hour of Code", short: "Hour of Code", kind: "class", x: 2940, accent: "yellow", details: ["We ran an Hour of Code session for 15 students using Microsoft MakeCode. When the school computers and internet did not work, we gave the students internet access from our phones."], actions: [{ label: "See Hour of Code", href: "projects.html#hour-of-code" }] },

@@ -1,3 +1,4 @@
+// Shared navigation, current-year, and experience-counter behavior.
 (() => {
   const menuToggle = document.querySelector(".menu-toggle");
   const navigation = document.querySelector("#primary-navigation");

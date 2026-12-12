@@ -1,3 +1,4 @@
+/* Reusable buttons, cards, tags, galleries, and interactive details. */
 .button {
   min-height: 3.3rem;
   display: inline-flex;
@@ -83,6 +84,64 @@
   padding-bottom: clamp(2.5rem, 6vw, 4.5rem);
 }
 
+.quest-map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 0.75rem;
+}
+
+.quest-map-stop {
+  min-width: 0;
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 0.85rem;
+  border: var(--line);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.quest-map-stop:nth-child(4n + 1) {
+  background: var(--coral);
+}
+
+.quest-map-stop:nth-child(4n + 2) {
+  background: var(--mint);
+}
+
+.quest-map-stop:nth-child(4n + 3) {
+  background: var(--yellow);
+}
+
+.quest-map-stop:nth-child(4n) {
+  background: var(--lilac);
+}
+
+.quest-map-stop:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.quest-map-stop span {
+  flex: 0 0 auto;
+  width: 1.8rem;
+  height: 1.8rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+}
+
+.quest-map-play {
+  margin: 1.25rem 0 0;
+}
+
 .story-promo {
   display: grid;
   gap: 1.5rem;
@@ -158,6 +217,7 @@
   padding: 0.45rem 0.65rem;
   border: var(--line);
   background: var(--mint);
+  color: var(--ink);
   box-shadow: 3px 3px 0 var(--ink);
   font-family: var(--font-pixel);
   font-size: 0.46rem;
@@ -170,7 +230,7 @@
 }
 
 .project-card-hour .mission-header .card-kicker {
-  color: var(--yellow);
+  color: var(--paper);
 }
 
 .project-summary {
@@ -349,6 +409,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .button,
+  .quest-map-stop,
   .gallery-trigger img,
   .icon-link {
     transition: none;

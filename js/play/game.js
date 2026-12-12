@@ -1,3 +1,4 @@
+// Game state, input, dialogs, saved progress, and animation loop.
 (() => {
   const canvas = document.querySelector("#play-canvas");
   const stage = document.querySelector("#play-stage");

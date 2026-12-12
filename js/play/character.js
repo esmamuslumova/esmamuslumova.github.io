@@ -1,3 +1,4 @@
+// Draw the animated player using canvas shapes only.
 (() => {
   const ink = "#1b1f3b";
   const hair = "#503126";

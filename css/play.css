@@ -1,3 +1,4 @@
+/* Play-page game canvas, controls, dialogs, and text fallback. */
 .play-game {
   margin-bottom: clamp(3rem, 8vw, 6rem);
 }
