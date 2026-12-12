@@ -1,0 +1,583 @@
+.play-game {
+  margin-bottom: clamp(3rem, 8vw, 6rem);
+}
+
+.play-game-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.play-game-heading h2 {
+  margin: 0.45rem 0 0;
+  font-size: clamp(2rem, 6vw, 3.8rem);
+  letter-spacing: -0.07em;
+}
+
+.play-game-heading > p {
+  max-width: 32rem;
+  margin: 0;
+}
+
+.play-progress {
+  display: grid;
+  grid-template-columns: auto minmax(4rem, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.play-progress progress,
+.play-map-progress progress {
+  width: 100%;
+  height: 0.7rem;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--ink);
+  appearance: none;
+  background: var(--paper);
+}
+
+.play-progress progress::-webkit-progress-bar,
+.play-map-progress progress::-webkit-progress-bar {
+  background: var(--paper);
+}
+
+.play-progress progress::-webkit-progress-value,
+.play-map-progress progress::-webkit-progress-value {
+  background: var(--mint);
+}
+
+.play-progress progress::-moz-progress-bar,
+.play-map-progress progress::-moz-progress-bar {
+  background: var(--mint);
+}
+
+.play-progress strong {
+  min-width: 2.8rem;
+  text-align: right;
+}
+
+.play-stage {
+  position: relative;
+  overflow: hidden;
+  border: var(--line);
+  background: var(--paper);
+  box-shadow: 5px 5px 0 var(--ink);
+  isolation: isolate;
+}
+
+.play-stage canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 16 / 9;
+  cursor: crosshair;
+  transition: opacity 120ms ease;
+}
+
+.play-stage.is-traveling canvas {
+  opacity: 0.18;
+}
+
+.play-map-open {
+  position: absolute;
+  z-index: 2;
+  top: clamp(0.55rem, 2vw, 1rem);
+  right: clamp(0.55rem, 2vw, 1rem);
+  min-width: 4.5rem;
+  min-height: 2.8rem;
+  padding: 0.55rem 0.75rem;
+  border: var(--line);
+  background: var(--yellow);
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.play-map-open span {
+  margin-left: 0.2rem;
+}
+
+.play-stage-hint {
+  position: absolute;
+  bottom: 0.55rem;
+  left: 0.65rem;
+  max-width: calc(100% - 7rem);
+  margin: 0;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--ink);
+  background: rgb(250 246 238 / 92%);
+  font-size: clamp(0.6rem, 1.5vw, 0.78rem);
+  font-weight: 600;
+  line-height: 1.35;
+  pointer-events: none;
+}
+
+.play-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.play-touch-controls,
+.play-game-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.play-control {
+  min-width: 4.2rem;
+  min-height: 3.5rem;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 0.1rem;
+  padding: 0.35rem 0.55rem;
+  border: var(--line);
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.play-control > span {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.play-control small {
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.play-left {
+  background: var(--lilac);
+}
+
+.play-right {
+  background: var(--blue);
+  color: var(--paper);
+}
+
+.play-jump {
+  background: var(--mint);
+}
+
+.play-action {
+  background: var(--coral);
+}
+
+.play-game-actions .button {
+  min-height: 3.5rem;
+  padding: 0.6rem 0.9rem;
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+}
+
+.play-live-status {
+  min-height: 1.6em;
+  margin: 0.9rem 0 0;
+  font-size: 0.82rem;
+}
+
+.play-stop-dialog,
+.play-map-dialog {
+  width: min(52rem, calc(100vw - 1.5rem));
+  max-width: none;
+  max-height: min(88dvh, 52rem);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 7px 7px 0 var(--ink);
+}
+
+.play-stop-dialog::backdrop,
+.play-map-dialog::backdrop {
+  background: rgb(27 31 59 / 78%);
+}
+
+.play-stop-card {
+  min-height: 17rem;
+  padding: clamp(1.15rem, 4vw, 2.5rem);
+  border-top: 0.8rem solid var(--mint);
+  background: var(--paper);
+}
+
+.play-stop-card[data-accent="coral"] {
+  border-top-color: var(--coral);
+}
+
+.play-stop-card[data-accent="blue"] {
+  border-top-color: var(--blue);
+}
+
+.play-stop-card[data-accent="yellow"] {
+  border-top-color: var(--yellow);
+}
+
+.play-stop-card[data-accent="mint"] {
+  border-top-color: var(--mint);
+}
+
+.play-stop-card[data-accent="lilac"] {
+  border-top-color: var(--lilac);
+}
+
+.play-dialog-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.play-dialog-top .section-kicker {
+  margin: 0;
+}
+
+.play-dialog-close {
+  flex: 0 0 auto;
+  width: 2.65rem;
+  height: 2.65rem;
+  display: grid;
+  place-items: center;
+  border: var(--line);
+  background: var(--yellow);
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: pointer;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.play-stop-card h2,
+.play-map-panel h2 {
+  margin: 0.8rem 0 1rem;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+
+.play-stop-copy {
+  max-width: 68ch;
+  font-size: clamp(1rem, 2.4vw, 1.15rem);
+}
+
+.play-stop-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.play-stop-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.2rem;
+}
+
+.play-stop-links .button {
+  min-height: 2.85rem;
+  padding: 0.6rem 0.9rem;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.play-map-dialog {
+  width: min(66rem, calc(100vw - 1.5rem));
+}
+
+.play-map-panel {
+  padding: clamp(1rem, 4vw, 2.25rem);
+}
+
+.play-map-panel .play-dialog-top {
+  align-items: center;
+}
+
+.play-map-panel h2 {
+  margin-bottom: 0;
+}
+
+.play-map-progress {
+  display: grid;
+  grid-template-columns: auto minmax(4rem, 1fr) auto;
+  align-items: center;
+  gap: 0.7rem;
+  margin-block: 1.25rem;
+  font-size: 0.75rem;
+}
+
+.play-map-world {
+  position: relative;
+  min-height: 21rem;
+  overflow: hidden;
+  border: var(--line);
+  background:
+    radial-gradient(circle at 18% 22%, rgb(255 210 63 / 38%) 0 0.35rem, transparent 0.4rem),
+    radial-gradient(circle at 77% 76%, rgb(74 222 164 / 42%) 0 0.4rem, transparent 0.45rem),
+    var(--lilac);
+}
+
+.play-map-route {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.play-map-stops {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 0.2rem;
+  margin: 0;
+  padding: 0.5rem;
+  list-style: none;
+}
+
+.play-map-stops li {
+  min-width: 0;
+  display: grid;
+  place-items: center;
+}
+
+.play-map-stop {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 12rem);
+  min-height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  padding: 0.45rem;
+  border: var(--line);
+  background: var(--paper);
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+
+.play-map-number {
+  flex: 0 0 auto;
+  width: 1.7rem;
+  height: 1.7rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--yellow);
+  font-family: var(--font-pixel);
+  font-size: 0.43rem;
+}
+
+.play-map-label {
+  font-size: clamp(0.62rem, 1.5vw, 0.82rem);
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.play-map-stop.is-visited {
+  background: var(--mint);
+}
+
+.play-map-stop.is-current {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.play-map-stop.is-current::after {
+  position: absolute;
+  right: -0.35rem;
+  bottom: -0.55rem;
+  padding: 0.15rem 0.3rem;
+  border: 1px solid var(--ink);
+  background: var(--yellow);
+  content: "YOU";
+  font-family: var(--font-pixel);
+  font-size: 0.35rem;
+}
+
+.play-map-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.play-map-pin,
+.play-map-visited {
+  width: 1.3rem;
+  height: 1.3rem;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--yellow);
+  font-size: 0.8rem;
+}
+
+.play-map-visited {
+  margin-left: 0.75rem;
+  background: var(--mint);
+}
+
+.play-map-help {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+}
+
+.play-text-fallback {
+  margin-block: clamp(2.5rem, 7vw, 5rem);
+  border: var(--line);
+  background: var(--yellow);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.play-text-fallback summary {
+  min-height: 3.5rem;
+  padding: 1rem 1.2rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.play-text-fallback ol {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0 1rem 1rem 3.5rem;
+}
+
+.play-text-fallback li {
+  padding: 1rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+}
+
+.play-text-fallback h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.play-text-fallback p:last-child {
+  margin-bottom: 0;
+}
+
+.play-skip-link {
+  margin-bottom: 0;
+}
+
+@media (min-width: 760px) {
+  .play-game-heading {
+    flex-direction: row;
+    align-items: end;
+    justify-content: space-between;
+  }
+
+  .play-stage {
+    max-width: 1100px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .play-progress {
+    grid-template-columns: 1fr auto;
+    gap: 0.35rem 0.7rem;
+  }
+
+  .play-progress progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .play-controls {
+    align-items: stretch;
+  }
+
+  .play-touch-controls {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  .play-control {
+    min-width: 0;
+    min-height: 3.2rem;
+    padding-inline: 0.25rem;
+  }
+
+  .play-game-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .play-game-actions .button {
+    min-width: 0;
+  }
+
+  .play-map-progress {
+    grid-template-columns: 1fr auto;
+  }
+
+  .play-map-progress progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .play-map-world {
+    min-height: 24rem;
+  }
+
+  .play-map-stops {
+    padding: 0.35rem;
+  }
+
+  .play-map-stop {
+    min-height: 3.2rem;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.25rem;
+    box-shadow: 2px 2px 0 var(--ink);
+    text-align: center;
+  }
+
+  .play-map-label {
+    font-size: 0.62rem;
+  }
+
+  .play-text-fallback ol {
+    padding-left: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-stage canvas {
+    transition: none;
+  }
+
+  .play-control,
+  .play-map-stop,
+  .play-dialog-close {
+    scroll-behavior: auto;
+  }
+}

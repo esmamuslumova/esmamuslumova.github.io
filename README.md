@@ -9,7 +9,7 @@ A static portfolio for SITE 1101 Project 4. It uses plain HTML, CSS, and JavaScr
 - `projects.html` — Projects
 - `play.html` — Play my story
 
-The shared design system is split across `css/base.css`, `css/layout.css`, and `css/components.css`. The side-scrolling story game has its own styles in `css/game.css` and behavior in `js/game.js`; the project photo lightbox is in `js/projects.js`. Shared navigation and XP display behavior lives in `js/main.js`.
+The shared design system is split across `css/base.css`, `css/layout.css`, and `css/components.css`. The side-scrolling resume game uses `css/play.css` and the small modules in `js/play/`; it draws its character and world directly on a canvas. The project photo lightbox is in `js/projects.js`. Shared navigation and XP display behavior lives in `js/main.js`.
 
 ## Preview locally
 
